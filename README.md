@@ -58,7 +58,3 @@ flowchart LR
 5. Optional, for a dashboard: build an AI/BI dashboard from `dashboard/dashboard_queries.sql`.
 
 `fct_sales` loads orders from 1997 onwards to keep runs quick on serverless compute; widen the `WHERE` clause in `02` for more history. Re-running `01` rebuilds `dim_customer` and clears its SCD history.
-
-## Screenshots
-
-_Add screenshots of the charts, the SCD2 history output and the dashboard to `docs/` and link them here._
